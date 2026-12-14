@@ -46,3 +46,8 @@ The project is fully **menu-driven** and runs in the console.
 3. Compile the program:
    ```bash
    javac pratical23/LibraryManagement.java
+
+   ## 👨‍💻 Developer
+
+Aryan Doke
+GitHub: [@AryanDoke13](https://github.com/AryanDoke13)
