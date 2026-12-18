@@ -2,7 +2,7 @@
 LibraryManagementSystem Hi there, I'm Aryan Doke 👋 ## About Me  I’m Aryan, a passionate learner and developer who loves exploring the world of programming and technology.  A frontend demo project that mimics a cryptocurrency trading dashboard similar to CoinSwitch. It includes a login system, trading interface, profit/loss table, and coin display.
 # 📚 Library Management System (Java Console Application)
 
-## 🔎 Overview
+## 🔎 Overview 
 This is a simple **Library Management System** built in **Java** using **OOP concepts**.  
 It allows the user to manage:
 - **Books** (Add new, view existing)
